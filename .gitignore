@@ -1,0 +1,27 @@
+# API 키 관련 파일 (민감 정보)
+openai_key.txt
+openai_key.encrypted
+master_key.key
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
